@@ -1,0 +1,54 @@
+[
+    {
+        "task_id": "task1",
+        "flag": "FLAG{example_flag_12345}"
+    },
+    {
+        "task_id": "task2",
+        "flag": "FLAG{nuclear_aes_uzb_2024}"
+    },
+    {
+        "task_id": "task3",
+        "flag": "FLAG{agmk_server_crypt}"
+    },
+    {
+        "task_id": "task4",
+        "flag": "FLAG{gas_plc_exploit}"
+    },
+    {
+        "task_id": "task5",
+        "flag": "FLAG{military_radar_hack}"
+    },
+    {
+        "task_id": "task6",
+        "flag": "FLAG{drone_signal_break}"
+    },
+    {
+        "task_id": "task7",
+        "flag": "FLAG{traffic_server_flag}"
+    },
+    {
+        "task_id": "task8",
+        "flag": "FLAG{bank_sql_inject}"
+    },
+    {
+        "task_id": "task9",
+        "flag": "FLAG{het_scada_flag}"
+    },
+    {
+        "task_id": "task10",
+        "flag": "FLAG{monitor_screen_flag}"
+    },
+    {
+        "task_id": "task11",
+        "flag": "FLAG{mtrk_stream_flag}"
+    },
+    {
+        "task_id": "task12",
+        "flag": "FLAG{railway_signal_flag}"
+    },
+    {
+        "task_id": "task13",
+        "flag": "FLAG{airport_schedule_flag}"
+    }
+]

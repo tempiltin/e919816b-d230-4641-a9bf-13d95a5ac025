@@ -1,0 +1,98 @@
+[
+    {
+        "id": "task2",
+        "name": "Nuclear Generator - AES",
+        "description": "AES obyekti ichida joylashgan yadroviy generatorni buzib kirish uchun, sizga maxsus kriptografik algoritmni teskari muhandislik qilish talab etiladi. AES shifrlash kalitini toping va tizimga kirish uchun flagni aniqlang.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/1.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 200
+    },
+    {
+        "id": "task3",
+        "name": "AGMK",
+        "description": "AGMK kon majmuasining markaziy serveriga kirish uchun, sizga bir nechta tarmoq trafiklarini tahlil qilish va maxfiy parolni aniqlash kerak. Serverda yashirin flagni toping.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/2.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 180
+    },
+    {
+        "id": "task4",
+        "name": "Gaz/Benzin Zaprapka",
+        "description": "Gaz zaprapka tizimining SCADA serveriga kirish uchun, sizga PLC qurilmasining zaifliklarini aniqlash va ekspluatatsiya qilish talab etiladi. Flagni toping.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/3.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 170
+    },
+    {
+        "id": "task5",
+        "name": "Xarbiy qism havo mudofa tizimlari",
+        "description": "Xarbiy qismning havo mudofa tizimiga kirish uchun, sizga radar signallarini tahlil qilish va zaiflikni ekspluatatsiya qilish kerak. Flagni toping.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/4.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 220
+    },
+    {
+        "id": "task6",
+        "name": "Chegarada rezvetka qilayotgan dron",
+        "description": "Chegarada rezvetka qilayotgan dronning boshqaruv kanalini tahlil qilib, signalni buzib kirish va flagni topish talab etiladi.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/5.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 210
+    },
+    {
+        "id": "task7",
+        "name": "Svetofor",
+        "description": "Shahar svetofor tizimining markaziy boshqaruv serveriga kirish uchun, sizga tarmoq trafikini tahlil qilish va zaiflikni ekspluatatsiya qilish kerak. Flagni toping.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/6.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 160
+    },
+    {
+        "id": "task8",
+        "name": "Bank",
+        "description": "Bankning moliyaviy serveriga kirish uchun, sizga SQL injection zaifligini ekspluatatsiya qilish va flagni topish talab etiladi.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/7.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 230
+    },
+    {
+        "id": "task9",
+        "name": "HET- elektr energiya",
+        "description": "Elektr energiya ta'minoti tizimining SCADA serveriga kirish uchun, sizga tarmoq protokollarini tahlil qilish va flagni topish kerak.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/8.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 190
+    },
+    {
+        "id": "task10",
+        "name": "Reklama Monitori",
+        "description": "Shahar reklama monitorining markaziy serveriga kirish uchun, sizga ekran signalini tahlil qilish va flagni topish talab etiladi.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/9.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 150
+    },
+    {
+        "id": "task11",
+        "name": "MTRK TV UZ",
+        "description": "MTRK TV UZ televideniye serveriga kirish uchun, sizga video streamni tahlil qilish va flagni topish kerak.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/10.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 200
+    },
+    {
+        "id": "task12",
+        "name": "Temir yo'l",
+        "description": "Temir yo'l boshqaruv tizimiga kirish uchun, sizga signalizatsiya protokollarini tahlil qilish va flagni topish talab etiladi.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/11.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 180
+    },
+    {
+        "id": "task13",
+        "name": "Ayroport",
+        "description": "Ayroport boshqaruv tizimiga kirish uchun, sizga parvoz jadvalini tahlil qilish va flagni topish kerak.",
+        "image": "https://raw.githubusercontent.com/tempiltin/e919816b-d230-4641-a9bf-13d95a5ac025/main/images/12.jpg",
+        "video": "https://www.youtube.com/embed/32wv9Lf_FUY?si=cRKWtnwyxHgs1vfW",
+        "coin": 210
+    }
+]
